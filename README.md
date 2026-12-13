@@ -1,2 +1,5 @@
 # lp-inventario
-Landing page de inventario e partilha de bens - Ricardo Silva Advocacia
+
+Landing page isolada, sem links para o site principal.
+
+Publicada em https://inventarioemvoltaredonda.ricardosilvaadvocacia.com.br/ pelo Cloudflare Workers (pasta `public`).
